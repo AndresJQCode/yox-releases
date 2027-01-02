@@ -28,7 +28,7 @@ cifran tus secretos.
 
 ## Comprobar la descarga
 
-Cada versión trae dos listas con el SHA-256 de sus archivos: `Yox-X.Y.Z-SHA256SUMS`, la de Windows, y `Yox-X.Y.Z-mac-SHA256SUMS`, la de Mac.
+Desde la 0.3.0, cada versión trae dos listas con el SHA-256 de sus archivos: `Yox-X.Y.Z-SHA256SUMS`, la de Windows, y `Yox-X.Y.Z-mac-SHA256SUMS`, la de Mac.
 
 En Windows, calcula el del instalador y busca el mismo en la lista:
 
@@ -78,5 +78,5 @@ Cloudflare, por donde pasa la conexión. Lo que eliminas de la nube puede seguir
 “Run anyway”. For a Mac with Apple Silicon (macOS 12 or later), get the `.dmg` from the same release and drag Yox to
 Applications; it is not signed by Apple yet, so open it once and then choose “Open Anyway” in System Settings → Privacy & Security. Yox updates itself when you
 accept, on Mac from 0.5.0 on and only from Applications; if your Mac has an earlier version, download the `.dmg` once more. The optional cloud is by invitation only for now: the values of secret variables are encrypted on your computer, but the
-server, and Cloudflare in front of it, can read the rest, such as names, URLs and bodies. Backups may keep removed data for up to 35 days. To check a download, compare its SHA-256 with the signed `Yox-X.Y.Z-SHA256SUMS`, or `Yox-X.Y.Z-mac-SHA256SUMS` on Mac. See [AVISO.md](AVISO.md) for the terms and the
+server, and Cloudflare in front of it, can read the rest, such as names, URLs and bodies. Backups may keep removed data for up to 35 days. To check a download, compare its SHA-256 with the signed list: `Yox-X.Y.Z-SHA256SUMS` on Windows or `Yox-X.Y.Z-mac-SHA256SUMS` on Mac. See [AVISO.md](AVISO.md) for the terms and the
 third-party licenses.
